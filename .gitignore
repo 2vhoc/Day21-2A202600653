@@ -1,0 +1,5 @@
+# Model weights on HuggingFace Hub — https://huggingface.co/2vhoc/lab21
+lab21_lora_t4/
+*.safetensors
+*.bin
+checkpoint-*/
